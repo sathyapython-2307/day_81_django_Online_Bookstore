@@ -1,0 +1,9 @@
+
+<h1>Books in Category: {{ category.name }}</h1>
+<ul>
+{% for book in books %}
+    <li>{{ book.title }} - ${{ book.price }}</li>
+{% empty %}
+    <li>No books found.</li>
+{% endfor %}
+</ul>

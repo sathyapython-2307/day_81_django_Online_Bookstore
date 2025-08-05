@@ -1,0 +1,19 @@
+<h1>Welcome to the Online Bookstore</h1>
+
+<h2>Authors:</h2>
+<ul>
+  {% for author in authors %}
+    <li><a href="{% url 'books_by_author' author.id %}">{{ author.name }}</a></li>
+  {% empty %}
+    <li>No authors available.</li>
+  {% endfor %}
+</ul>
+
+<h2>Categories:</h2>
+<ul>
+  {% for category in categories %}
+    <li><a href="{% url 'books_by_category' category.id %}">{{ category.name }}</a></li>
+  {% empty %}
+    <li>No categories available.</li>
+  {% endfor %}
+</ul>
